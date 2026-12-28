@@ -16,7 +16,7 @@ sections:
         text: Download CV
         url: uploads/resume.pdf
       headings:
-        about: ''
+        about: 'Welcome!'
         education: ''
         interests: ''
     design:
@@ -104,7 +104,7 @@ sections:
       # Reduce spacing
       spacing:
         padding: [0, 0, 0, 0]
-  - block: cta-card
+  <!-- - block: cta-card
     demo: true # Only display this section in the HugoBlox Kit demo site
     content:
       title: 👉 Build your own academic website like this
@@ -123,5 +123,5 @@ sections:
       card:
         # Card background color (CSS class)
         css_class: 'bg-primary-300 dark:bg-primary-700'
-        css_style: ''
+        css_style: '' -->
 ---
