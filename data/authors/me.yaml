@@ -59,7 +59,7 @@ education:
       text: Dissertation
       url: https://doi.org/10.7916/D8VQ32S9
       icon: hero/arrow-down-tray
-  - degree: MS Natural Sciences (Physical): Seismology concentration 
+  - degree: "MS Natural Sciences (Physical; Seismology concentration)"
     institution: University of Cambridge
     start: 2009-09-01
     end: 2015-05-31
