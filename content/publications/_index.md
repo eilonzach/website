@@ -16,8 +16,6 @@ draft: false
 
 Below is a curated list of my publications showcasing my research in seismic attenuation, mantle dynamics, and tectonics. Each entry links to the full text when available.
 
-{{< list_collection collection="publication" >}}
-
 ---
 
 ### Featured Publications
