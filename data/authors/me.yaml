@@ -2,23 +2,26 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: Dr. Alex Johnson
-  given: Alex
-  family: Johnson
+  display: Zach Eilon
+  given: Zach
+  family: Eilon
   alternate: ''  # Example: 王伟
   pronunciation: ''  # Example: Wáng Wěi
   pronouns: he/him
 postnominals:
   - PhD
-  - MIEEE
 status:
   icon: "☕️"
-role: Senior AI Research Scientist
+role: Professor of Earth Science
 bio: |
-  Alex Johnson is a Senior AI Research Scientist at Meta AI. His research
-  has been published in top conferences like NeurIPS and ICML, with over
-  10,000 citations. Alex is passionate about pushing the boundaries of AI
-  while ensuring ethical development.
+  Welcome! I am a Professor of Earth Science at the University of California, Santa Barbara. 
+  My research addresses fundamental questions about tectonic processes using geophysical tools, mostly seismology. 
+  I research both continental and oceanic plates, with a focus on deep mantle lithospheric structure, and the lithosphere-asthenosphere boundary region. 
+  My research involves both method development – improving our techniques for  extracting information from data – and fieldwork, 
+  including planning and executing research cruises to collect ocean-bottom seismic data from never-before-studied parts of the oceans. 
+  My primary areas of expertise are seismic tomography, inverse methods, anisotropy, and attenuation. 
+  I try to find ways to combine a wide range of data types to harness their distinct but complementary constraints on Earth structure. 
+  # Browse through the tabs above to find out more about my work. 
 
 affiliations:
   - name: Meta AI
