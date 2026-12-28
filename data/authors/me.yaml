@@ -30,7 +30,7 @@ affiliations:
 
 links:
   - icon: at-symbol
-    url: mailto:eion@ucsb.edu
+    url: mailto:eilon@ucsb.edu
     label: E-mail Me
   - icon: brands/github
     url: https://github.com/eilonzach
@@ -62,7 +62,7 @@ education:
   - degree: "MS Natural Sciences (Physical; Seismology concentration)"
     institution: University of Cambridge
     start: 2009-09-01
-    end: 2015-05-31
+    end: 2010-05-31
   - degree: MA (Cantab) Natural Sciences (Physical)
     institution: University of Cambridge
     start: 2006-09-01
@@ -75,11 +75,11 @@ experience:
   - role: Associate Professor
     org: Earth Science Department, UCSB
     start: 2022-07-01
-    end: 2026-06-31
+    end: 2026-06-30
   - role: Assistant Professor
     org: Earth Science Department, UCSB
-    start: 2016-06-31
-    end: 2022-06-31    
+    start: 2016-06-30
+    end: 2022-06-30    
   - role: Postdoctoral Researcher
     org: DEEPS, Brown University
     start: 2016-09-01
