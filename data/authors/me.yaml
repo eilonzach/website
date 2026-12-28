@@ -35,7 +35,7 @@ links:
   - icon: brands/github
     url: https://github.com/eilonzach
   - icon: brands/linkedin
-    url: https://www.linkedin.com/in/example/
+    url: https://www.linkedin.com/in/zach-eilon-66243575/
   - icon: academicons/google-scholar
     url: https://scholar.google.com/citations?user=UzZWFLEAAAAJ&hl=en
   - icon: academicons/orcid
@@ -47,6 +47,9 @@ interests:
   - Inverse Theory
   - Plate structure
   - Tomography
+  - Seismic anisotropy
+  - Seismic attenuation
+  - Mid-Ocean Ridges
 
 education:
   - degree: PhD Geophysics
