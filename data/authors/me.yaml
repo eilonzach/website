@@ -62,6 +62,9 @@ education:
       text: Dissertation
       url: https://doi.org/10.7916/D8VQ32S9
       icon: hero/arrow-down-tray
+  - degree: "MPhil"
+    institution: Columbia University
+    end: 2014  
   - degree: "MS Natural Sciences (Physical; Seismology concentration)"
     institution: University of Cambridge
     start: 2009-09-01
@@ -83,11 +86,11 @@ experience:
     org: Earth Science Department, UCSB
     start: 2016-06-30
     end: 2022-06-30    
-  - role: Postdoctoral Researcher
+  - role: Postdoctoral Research Associate
     org: DEEPS, Brown University
     start: 2016-09-01
     end: 2017-10-31    
-  - role: Graduate Student Researcher
+  - role: Graduate Research Fellow
     org: Columbia University
     start: 2011-09-01
     end: 2016-06-30
