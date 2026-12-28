@@ -14,7 +14,7 @@ sections:
       # Show a call-to-action button under your biography? (optional)
       button:
         text: Download CV
-        url: uploads/resume.pdf
+        url: uploads/CV_website_20261228.pdf
       headings:
         about: 'Welcome!'
         education: ''
@@ -38,11 +38,13 @@ sections:
       title: '📚 My Research'
       subtitle: ''
       text: |-
-        Use this area to speak to your mission. I'm a research scientist in the Moonshot team at DeepMind. I blog about machine learning, deep learning, and moonshots.
+        My group and I seek to learn about the character and dynamics of the Earth's tectonic plates. In particular, we are interested in the plate boundaries: rifts, ridges, subduction zones, and -- most of all -- the crucial boundary at the bottom of the plate, the ``LAB'' (Lithosphere-Asthenosphere Boundary) that mediates the relationship between the plates and the planetary interior. 
 
-        I apply a range of qualitative and quantitative methods to comprehensively investigate the role of science and technology in the economy.
+        We apply a variety of geophysical techniques to investigate the deep inaccessible portions of the planet: body and surface wave tomography, shear wave splitting, body wave attenuation, receiver functions (both P-s and S-p), among others. My favourite work involves harnessing multiple data types in joint inversions, using disparate observations with complementary sensitivity to address any one data-type's weak spots.
 
-        Please reach out to collaborate 😃
+    I think a lot about ``inverse theory'', which includes regression, tomography, machine learning, etc... anything that involves the mathematical relationships between what we can observe and what we want to know. 
+
+        Please reach out if you are interested in joining my group or collaborating 😃
     design:
       columns: '1'
   - block: collection
